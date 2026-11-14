@@ -56,6 +56,10 @@ import AboutAI from "./pagesAI/AboutAI";
 import ContactAI from "./pagesAI/ContactAI";
 import AdminAIDashboard from "./adminAI/AdminAIDashboard";
 import AIChat from "./pagesAI/AIChat";
+import BlogAI from "./pagesAI/BlogAI";
+import BlogDetailAI from "./pagesAI/BlogDetailAI";
+import FAQAI from "./pagesAI/FAQAI";
+import TechnologiesAI from "./pagesAI/TechnologiesAI";
 
 
 
@@ -126,6 +130,10 @@ const App=()=>{
                 <Route path="contactai" element={<ContactAI/>}/>
                 <Route path="adminai/dashboard" element={<AdminAIDashboard/>}/>
                 <Route path="ai-assistant" element={<AIChat/>}/>
+                <Route path="/blogai" element={<BlogAI/>}/>
+                <Route path="/blogai/:slug" element={<BlogDetailAI/>}/>
+                <Route path="/faqai" element={<FAQAI/>}/>
+                <Route path="/technologiesai" element={<TechnologiesAI/>}/>
 
                 </Route>
 

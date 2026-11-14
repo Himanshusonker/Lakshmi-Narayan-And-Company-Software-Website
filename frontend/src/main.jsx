@@ -59,6 +59,11 @@ import "./css/AboutAI.css";
 import "./css/ContactAI.css";
 import "./css/AdminAIDashboard.css";
 import "./css/AIChat.css";
+import "./css/FooterAI.css";
+import "./css/BlogAI.css";
+import "./css/BlogDetailAI.css";
+import "./css/FAQAI.css";
+import "./css/TechnologiesAI.css";
 
 
 

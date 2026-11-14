@@ -1,0 +1,425 @@
+/* =========================================================
+   BLOG DETAIL AI PAGE
+========================================================= */
+
+.blog-detail-ai-page {
+    background: #020b1d;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.blog-detail-ai-container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.blog-detail-ai-hero {
+    padding: 100px 0 80px;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(245,185,66,0.15), transparent 30%),
+        radial-gradient(circle at 20% 70%, rgba(0,120,255,0.10), transparent 35%),
+        #07142f;
+}
+
+.blog-detail-ai-back {
+    color: #aeb8cc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.blog-detail-ai-back:hover {
+    color: #f5b942;
+}
+
+.blog-detail-ai-hero-content {
+    max-width: 900px;
+    margin: 55px auto 0;
+    text-align: center;
+}
+
+.blog-detail-ai-category {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 30px;
+    color: #07142f;
+    background: #f5b942;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.blog-detail-ai-icon {
+    font-size: 75px;
+    margin: 25px 0 15px;
+}
+
+.blog-detail-ai-hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.1;
+    margin: 0 0 25px;
+}
+
+.blog-detail-ai-description {
+    max-width: 760px;
+    margin: auto;
+    color: #c3cada;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.blog-detail-ai-meta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    color: #8e9ab0;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.blog-detail-ai-content-section {
+    padding: 90px 0;
+}
+
+.blog-detail-ai-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 60px;
+    align-items: start;
+}
+
+.blog-detail-ai-article {
+    max-width: 780px;
+}
+
+.blog-detail-ai-introduction {
+    font-size: 21px;
+    line-height: 1.9;
+    color: #d9deea;
+    padding-bottom: 35px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.blog-detail-ai-section {
+    margin-bottom: 45px;
+}
+
+.blog-detail-ai-section h2 {
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.blog-detail-ai-section h2::before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 25px;
+    margin-right: 12px;
+    vertical-align: -2px;
+    border-radius: 4px;
+    background: #f5b942;
+}
+
+.blog-detail-ai-section p {
+    color: #aeb8cc;
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* =========================================================
+   CONCLUSION
+========================================================= */
+
+.blog-detail-ai-conclusion {
+    margin-top: 60px;
+    padding: 35px;
+    border-radius: 16px;
+    background: #07142f;
+    border: 1px solid rgba(245,185,66,0.22);
+}
+
+.blog-detail-ai-conclusion > span {
+    color: #f5b942;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blog-detail-ai-conclusion h2 {
+    margin: 12px 0;
+    font-size: 28px;
+}
+
+.blog-detail-ai-conclusion p {
+    color: #b5bfd1;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =========================================================
+   ARTICLE CTA
+========================================================= */
+
+.blog-detail-ai-article-cta {
+    margin-top: 55px;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    background:
+        radial-gradient(circle at center, rgba(245,185,66,0.12), transparent 65%),
+        #07142f;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.blog-detail-ai-article-cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.blog-detail-ai-article-cta p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: #aeb8cc;
+    line-height: 1.8;
+}
+
+.blog-detail-ai-main-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background: #f5b942;
+    color: #07142f;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+
+.blog-detail-ai-main-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(245,185,66,0.2);
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.blog-detail-ai-sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+.blog-detail-ai-sidebar-card {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    background: #07142f;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.blog-detail-ai-sidebar-card h3 {
+    margin: 0 0 20px;
+    font-size: 20px;
+}
+
+.blog-detail-ai-sidebar-card a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    color: #aeb8cc;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: 0.25s ease;
+}
+
+.blog-detail-ai-sidebar-card a:last-child {
+    border-bottom: none;
+}
+
+.blog-detail-ai-sidebar-card a:hover,
+.blog-detail-ai-sidebar-card a.active {
+    color: #f5b942;
+    padding-left: 5px;
+}
+
+
+/* =========================================================
+   SIDEBAR CTA
+========================================================= */
+
+.blog-detail-ai-sidebar-cta {
+    padding: 30px 24px;
+    text-align: center;
+    border-radius: 16px;
+    background:
+        linear-gradient(145deg, #0c2045, #07142f);
+    border: 1px solid rgba(245,185,66,0.25);
+}
+
+.blog-detail-ai-sidebar-cta-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.blog-detail-ai-sidebar-cta h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.blog-detail-ai-sidebar-cta p {
+    color: #9da9bd;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.blog-detail-ai-sidebar-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    border-radius: 7px;
+    color: #07142f;
+    background: #f5b942;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   BOTTOM NAVIGATION
+========================================================= */
+
+.blog-detail-ai-bottom {
+    padding: 30px 0;
+    background: #07142f;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.blog-detail-ai-bottom .blog-detail-ai-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.blog-detail-ai-bottom-link {
+    color: #f5b942;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   404
+========================================================= */
+
+.blog-detail-ai-not-found {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.blog-detail-ai-not-found-icon {
+    font-size: 90px;
+    font-weight: 900;
+    color: #f5b942;
+}
+
+.blog-detail-ai-not-found h1 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.blog-detail-ai-not-found p {
+    color: #aeb8cc;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .blog-detail-ai-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-detail-ai-sidebar {
+        position: static;
+    }
+
+    .blog-detail-ai-article {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .blog-detail-ai-hero {
+        padding: 70px 0 55px;
+    }
+
+    .blog-detail-ai-hero-content {
+        margin-top: 40px;
+    }
+
+    .blog-detail-ai-icon {
+        font-size: 60px;
+    }
+
+    .blog-detail-ai-meta {
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .blog-detail-ai-content-section {
+        padding: 60px 0;
+    }
+
+    .blog-detail-ai-section h2 {
+        font-size: 25px;
+    }
+
+    .blog-detail-ai-section p {
+        font-size: 16px;
+    }
+
+    .blog-detail-ai-introduction {
+        font-size: 18px;
+    }
+
+    .blog-detail-ai-conclusion,
+    .blog-detail-ai-article-cta {
+        padding: 25px;
+    }
+
+    .blog-detail-ai-bottom .blog-detail-ai-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

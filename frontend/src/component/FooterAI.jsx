@@ -2,189 +2,105 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 const FooterAI = () => {
-    const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="ai-footer">
+        <footer className="ai-main-footer">
 
-            <div className="ai-footer-container">
+            {/* =========================================================
+                FOOTER TOP
+            ========================================================= */}
 
-                {/* =========================================================
-                    COMPANY
-                ========================================================= */}
+            <div className="ai-footer-top">
 
-                <div className="ai-footer-column ai-footer-company">
+                <div className="ai-footer-container">
 
-                    <Link to="/" className="ai-footer-logo">
-                        <span className="ai-footer-logo-ai">AI</span>
-                        <span className="ai-footer-logo-text">
-                            Website
-                        </span>
-                    </Link>
+                    {/* =================================================
+                        COMPANY
+                    ================================================= */}
 
-                    <p>
-                        Building intelligent digital solutions with
-                        Artificial Intelligence, automation and modern
-                        software technologies.
-                    </p>
+                    <div className="ai-footer-company">
 
-                    <div className="ai-footer-social">
+                        {/* LOGO */}
 
-                        <a
-                            href="https://twitter.com/"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="Twitter"
-                        >
-                            𝕏
-                        </a>
+                        <Link to="/homeai" className="ai-footer-logo">
 
-                        <a
-                            href="https://www.linkedin.com/"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="LinkedIn"
-                        >
-                            in
-                        </a>
+                            <div className="ai-footer-logo-symbol">
+                                LN
+                            </div>
 
-                        <a
-                            href="https://www.facebook.com/"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="Facebook"
-                        >
-                            f
-                        </a>
+                            <div className="ai-footer-logo-text">
 
-                        <a
-                            href="https://www.instagram.com/"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="Instagram"
-                        >
-                            ◎
-                        </a>
+                                <strong>
+                                    LAKSHMI NARAYAN
+                                </strong>
 
-                    </div>
+                                <span>
+                                    AND COMPANY
+                                </span>
 
-                </div>
+                            </div>
+
+                        </Link>
 
 
-                {/* =========================================================
-                    COMPANY LINKS
-                ========================================================= */}
+                        {/* DESCRIPTION */}
 
-                <div className="ai-footer-column">
-
-                    <h3>Company</h3>
-
-                    <Link to="/about">
-                        About
-                    </Link>
-
-                    <Link to="/projects">
-                        Projects
-                    </Link>
-
-                    <Link to="/pricing">
-                        Pricing
-                    </Link>
-
-                    <Link to="/contact">
-                        Contact
-                    </Link>
-
-                </div>
+                        <p>
+                            Building intelligent digital solutions with
+                            Artificial Intelligence, automation and modern
+                            software technologies.
+                        </p>
 
 
-                {/* =========================================================
-                    SERVICES
-                ========================================================= */}
+                        {/* SOCIAL */}
 
-                <div className="ai-footer-column">
+                        <div className="ai-footer-social">
 
-                    <h3>Services</h3>
+                            {/* LinkedIn */}
 
-                    <Link to="/services">
-                        AI Development
-                    </Link>
-
-                    <Link to="/services">
-                        Web Development
-                    </Link>
-
-                    <Link to="/services">
-                        Software Development
-                    </Link>
-
-                    <Link to="/services">
-                        Mobile App Development
-                    </Link>
-
-                    <Link to="/services">
-                        AI Automation
-                    </Link>
-
-                </div>
+                            <a
+                                href="https://www.linkedin.com/in/himanshu-sonker-153b03436/"
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label="LinkedIn"
+                            >
+                                in
+                            </a>
 
 
-                {/* =========================================================
-                    AI SOLUTIONS
-                ========================================================= */}
+                            {/* Instagram */}
 
-                <div className="ai-footer-column">
-
-                    <h3>AI Solutions</h3>
-
-                    <Link to="/ai-solutions">
-                        AI Chatbots
-                    </Link>
-
-                    <Link to="/ai-solutions">
-                        Business Automation
-                    </Link>
-
-                    <Link to="/ai-solutions">
-                        Document AI
-                    </Link>
-
-                    <Link to="/ai-solutions">
-                        Customer Support AI
-                    </Link>
-
-                    <Link to="/ai-solutions">
-                        Custom AI Solutions
-                    </Link>
-
-                </div>
+                            <a
+                                href="https://www.instagram.com/lakshmi_narayan_and_company/"
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label="Instagram"
+                            >
+                                ig
+                            </a>
 
 
-                {/* =========================================================
-                    GET IN TOUCH
-                ========================================================= */}
+                            {/* Facebook */}
 
-                <div className="ai-footer-column ai-footer-contact">
+                            <a
+                                href="https://www.facebook.com/people/Lakshmi-Narayan-And-Company/61594406070268/"
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label="Facebook"
+                            >
+                                f
+                            </a>
 
-                    <h3>Get In Touch</h3>
 
+                            {/* X / Twitter */}
 
-                    {/* Email */}
-
-                    <div className="ai-footer-contact-item">
-
-                        <span className="ai-footer-contact-icon">
-                            ✉
-                        </span>
-
-                        <div>
-
-                            <small>
-                                Email
-                            </small>
-
-                            <a href="mailto:infolakshminarayanandco@gmail.com">
-                                infolakshminarayanandco@gmail.com
+                            <a
+                                href="https://x.com/LakshmiNarAndCo"
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label="Twitter"
+                            >
+                                𝕏
                             </a>
 
                         </div>
@@ -192,50 +108,257 @@ const FooterAI = () => {
                     </div>
 
 
-                    {/* Phone */}
+                    {/* =================================================
+                        COMPANY LINKS
+                    ================================================= */}
 
-                    <div className="ai-footer-contact-item">
+                    <div className="ai-footer-column">
 
-                        <span className="ai-footer-contact-icon">
-                            ☎
-                        </span>
+                        <h3>
+                            Company
+                        </h3>
 
-                        <div>
+                        {/* HOME */}
 
-                            <small>
-                                Phone
-                            </small>
+                        <Link to="/homeai">
+                            Home
+                        </Link>
 
-                            <a href="tel:+919335187678">
-                                +91 9335187678
-                            </a>
+                        {/* ABOUT */}
+
+                        <Link to="/aboutai">
+                            About
+                        </Link>
+
+                        {/* PROJECTS */}
+
+                        <Link to="/projectsai">
+                            Projects
+                        </Link>
+
+                        {/* PRICING */}
+
+                        <Link to="/pricingai">
+                            Pricing
+                        </Link>
+
+                        {/* CONTACT */}
+
+                        <Link to="/contactai">
+                            Contact
+                        </Link>
+
+                    </div>
+
+
+                    {/* =================================================
+                        SERVICES
+                    ================================================= */}
+
+                    <div className="ai-footer-column">
+
+                        <h3>
+                            Services
+                        </h3>
+
+                        <Link to="/servicesai">
+                            AI Development
+                        </Link>
+
+                        <Link to="/servicesai">
+                            Web Development
+                        </Link>
+
+                        <Link to="/servicesai">
+                            Software Development
+                        </Link>
+
+                        <Link to="/servicesai">
+                            Mobile App Development
+                        </Link>
+
+                        <Link to="/servicesai">
+                            AI Automation
+                        </Link>
+
+                    </div>
+
+
+                    {/* =================================================
+                        AI SOLUTIONS
+                    ================================================= */}
+
+                    <div className="ai-footer-column">
+
+                        <h3>
+                            AI Solutions
+                        </h3>
+
+                        <Link to="/ai-solutions">
+                            AI Chatbots
+                        </Link>
+
+                        <Link to="/ai-solutions">
+                            Business Automation
+                        </Link>
+
+                        <Link to="/ai-solutions">
+                            Document AI
+                        </Link>
+
+                        <Link to="/ai-solutions">
+                            Customer Support AI
+                        </Link>
+
+                        <Link to="/ai-solutions">
+                            Custom AI Solutions
+                        </Link>
+
+                    </div>
+
+
+                {/* ================================================= 
+                    RESOURCES 
+                ================================================= */} 
+                                
+                                <div className="ai-footer-column"> 
+                                    
+                                    <h3> Resources </h3> 
+                                    
+                                    <Link to="/blogai"> Blog </Link> 
+                                    
+                                    <Link to="/faqai"> FAQ </Link> 
+                                    
+                                    <Link to="/technologiesai"> Technologies </Link> 
+                                    
+                                    <Link to="/seoai"> SEO </Link> 
+                                    
+                                    <Link to="/securityai"> Security </Link> 
+                                    
+                                </div>
+
+
+                    {/* =================================================
+                        GET IN TOUCH
+                    ================================================= */}
+
+                    <div className="ai-footer-column ai-footer-contact">
+
+                        <h3>
+                            Get In Touch
+                        </h3>
+
+
+                        {/* EMAIL */}
+
+                        <div className="ai-contact-item">
+
+                            <span className="ai-contact-icon">
+                                ✉
+                            </span>
+
+                            <div>
+
+                                <small>
+                                    Email
+                                </small>
+
+                                <a
+                                    href="mailto:infolakshminarayanandco@gmail.com"
+                                >
+                                    infolakshminarayanandco@gmail.com
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        {/* PHONE */}
+
+                        <div className="ai-contact-item">
+
+                            <span className="ai-contact-icon">
+                                ☎
+                            </span>
+
+                            <div>
+
+                                <small>
+                                    Phone
+                                </small>
+
+                                <a href="tel:+919335187678">
+                                    +91 9335187678
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        {/* LOCATION */}
+
+                        <div className="ai-contact-item">
+
+                            <span className="ai-contact-icon">
+                                ◎
+                            </span>
+
+                            <div>
+
+                                <small>
+                                    Location
+                                </small>
+
+                                <p>
+                                    Coolie Bazar, Kanpur 208001
+                                </p>
+
+                            </div>
 
                         </div>
 
                     </div>
 
+                </div>
 
-                    {/* Location */}
+            </div>
 
-                    <div className="ai-footer-contact-item">
 
-                        <span className="ai-footer-contact-icon">
-                            ◎
+            {/* =========================================================
+                FOOTER CTA
+            ========================================================= */}
+
+            <div className="ai-footer-cta">
+
+                <div className="ai-footer-cta-container">
+
+                    <div>
+
+                        <span>
+                            HAVE AN AI PROJECT IN MIND?
                         </span>
 
-                        <div>
-
-                            <small>
-                                Location
-                            </small>
-
-                            <p>
-                                Coolie Bazar, Kanpur 208001
-                            </p>
-
-                        </div>
+                        <h2>
+                            Let's build something
+                            amazing together.
+                        </h2>
 
                     </div>
+
+
+                    <Link
+                        to="/contactai"
+                        className="ai-footer-cta-button"
+                    >
+                        Start Your Project
+
+                        <span>
+                            →
+                        </span>
+
+                    </Link>
 
                 </div>
 
@@ -251,11 +374,16 @@ const FooterAI = () => {
                 <div className="ai-footer-bottom-container">
 
                     <p>
-                        © {currentYear} AI Website.
-                        All rights reserved.
+
+                        © {new Date().getFullYear()}
+                        {" "}
+                        Lakshmi Narayan And Company.
+                        All Rights Reserved.
+
                     </p>
 
-                    <div className="ai-footer-bottom-links">
+
+                    <div className="ai-footer-legal">
 
                         <Link to="/privacy-policy">
                             Privacy Policy
@@ -276,4 +404,3 @@ const FooterAI = () => {
 };
 
 export default FooterAI;
-

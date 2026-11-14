@@ -64,6 +64,25 @@ const adminAIDashboardRouter = require("./Routes/adminAIDashboardRouter");
 const aiAssistantRouter =require("./Routes/aiAssistantRouter");
 
 
+// ============================================================
+//  End AI Router
+// ============================================================
+
+
+// ============================================================
+//  Start Mobile App AI Router
+// ============================================================
+
+
+const mobileHomeRouter = require('./RoutesMobileApp/mobileHomeRouter');
+
+
+
+// ============================================================
+//  End Mobile App AI Router
+// ============================================================
+
+
 
 const {notFound, errorHandler} = require("./middleware/errorAIMiddleware");
 
@@ -83,6 +102,8 @@ const helmet = require("helmet");
 const { apiLimiter, } = require("./middleware/rateLimitAIMiddleware");
 
 const securityMiddleware = require("./middleware/securityAIMiddleware");
+
+
 
 const bodyparser=require('body-parser')
 app.use(bodyparser.urlencoded({extended:true}));
@@ -210,6 +231,28 @@ app.use("/api/adminai/dashboard", adminAIDashboardRouter);
 
 app.use("/api/ai-assistant", aiAssistantRouter);
 
+
+// ============================================================
+//                         End AI
+// ============================================================
+
+
+// ============================================================
+//                         Start Mobile App AI
+// ============================================================
+
+app.use('/api/mobile/home', mobileHomeRouter);
+
+
+
+
+
+
+
+// ============================================================
+//                         End Mobile App AI
+// ============================================================
+
 // =========================================================
 // 404
 // =========================================================
@@ -226,6 +269,10 @@ app.use(errorHandler);
 app.use(securityMiddleware);
 
 app.use(apiLimiter);
+
+app.get('/favicon.ico', (req, res) => {
+  res.status(204).end();
+});
 
 app.get("/", (req, res) => {
     res.status(200).json({

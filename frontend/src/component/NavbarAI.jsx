@@ -17,18 +17,24 @@ const NavbarAI = () => {
                     LOGO
                 ===================================================== */}
 
-                <NavLink
-                    to="/"
-                    className="ai-navbar-logo"
-                    onClick={closeMenu}
-                >
-                    <span className="ai-navbar-logo-ai">
-                        AI
-                    </span>
+                <NavLink to="/homeai" className="ai-company-logo" onClick={closeMenu}>
 
-                    <span className="ai-navbar-logo-text">
-                        Website
-                    </span>
+                    <div className="ai-logo-symbol">
+                        LN
+                    </div>
+
+                    <div className="ai-logo-text">
+
+                        <strong>
+                            LAKSHMI NARAYAN
+                        </strong>
+
+                        <span>
+                            AND COMPANY
+                        </span>
+
+                    </div>
+                    
                 </NavLink>
 
 
