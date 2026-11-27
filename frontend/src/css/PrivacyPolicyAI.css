@@ -1,0 +1,390 @@
+
+/* =========================================
+   PRIVACY POLICY PAGE
+========================================= */
+
+.legal-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f7f9fc;
+  color: #263247;
+  font-family: inherit;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.legal-hero {
+  position: relative;
+  width: 100%;
+  padding: 100px 20px 85px;
+  background: linear-gradient(
+    135deg,
+    #020b1d 0%,
+    #07142f 55%,
+    #102b50 100%
+  );
+  overflow: hidden;
+  text-align: center;
+}
+
+.legal-hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  top: -180px;
+  right: -100px;
+  background: rgba(245, 185, 66, 0.12);
+  border-radius: 50%;
+  filter: blur(5px);
+}
+
+.legal-hero::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  bottom: -180px;
+  left: -80px;
+  background: rgba(245, 185, 66, 0.08);
+  border-radius: 50%;
+}
+
+.legal-hero .legal-container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.legal-tag {
+  display: inline-block;
+  padding: 9px 20px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(245, 185, 66, 0.45);
+  border-radius: 30px;
+  background: rgba(245, 185, 66, 0.08);
+  color: #f5b942;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.legal-hero h1 {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.legal-hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   LEGAL CONTENT
+========================================= */
+
+.legal-content {
+  padding: 70px 20px 90px;
+  background: #f7f9fc;
+}
+
+.legal-content .legal-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 55px;
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(7, 20, 47, 0.06);
+}
+
+/* Updated Date */
+
+.legal-updated {
+  display: inline-block;
+  padding: 12px 18px;
+  margin: 0 0 35px;
+  border-left: 3px solid #f5b942;
+  border-radius: 5px;
+  background: #fff8e8;
+  color: #526078;
+  font-size: 14px;
+}
+
+.legal-updated strong {
+  color: #07142f;
+}
+
+/* Headings */
+
+.legal-content h2 {
+  position: relative;
+  margin: 38px 0 16px;
+  padding-bottom: 12px;
+  color: #07142f;
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.legal-content h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 55px;
+  height: 3px;
+  border-radius: 5px;
+  background: #f5b942;
+}
+
+.legal-content h2:first-of-type {
+  margin-top: 0;
+}
+
+/* Paragraphs */
+
+.legal-content p {
+  margin: 0 0 16px;
+  color: #526078;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* Lists */
+
+.legal-content ul {
+  margin: 12px 0 22px;
+  padding-left: 25px;
+}
+
+.legal-content ul li {
+  position: relative;
+  padding-left: 7px;
+  margin-bottom: 12px;
+  color: #526078;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.legal-content ul li::marker {
+  color: #d6a12d;
+}
+
+/* =========================================
+   CONTACT BOX
+========================================= */
+
+.legal-contact {
+  margin-top: 25px;
+  padding: 28px 30px;
+  background: #f5f8fc;
+  border: 1px solid #e1e8f1;
+  border-left: 4px solid #f5b942;
+  border-radius: 12px;
+}
+
+.legal-contact h3 {
+  margin: 0 0 20px;
+  color: #07142f;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+.legal-contact p {
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.legal-contact strong {
+  color: #07142f;
+}
+
+.legal-contact a {
+  color: #b88720;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.legal-contact a:hover {
+  color: #07142f;
+  text-decoration: underline;
+}
+
+/* =========================================
+   THANK YOU TEXT
+========================================= */
+
+.legal-content .legal-thankyou {
+  margin-top: 35px;
+  color: #07142f;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.legal-back-btn {
+  display: table;
+  margin: 28px auto 0;
+  padding: 14px 30px;
+  border: 1px solid #f5b942;
+  border-radius: 8px;
+  background: #07142f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.legal-back-btn:hover {
+  background: #f5b942;
+  color: #07142f;
+  border-color: #f5b942;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(245, 185, 66, 0.2);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .legal-hero {
+    padding: 75px 20px 65px;
+  }
+
+  .legal-hero h1 {
+    font-size: 40px;
+  }
+
+  .legal-hero p {
+    font-size: 14px;
+  }
+
+  .legal-content {
+    padding: 45px 15px 65px;
+  }
+
+  .legal-content .legal-container {
+    padding: 35px 28px;
+    border-radius: 14px;
+  }
+
+  .legal-content h2 {
+    font-size: 21px;
+    margin-top: 32px;
+  }
+
+  .legal-content p,
+  .legal-content ul li {
+    font-size: 14px;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .legal-hero {
+    padding: 65px 18px 55px;
+  }
+
+  .legal-tag {
+    padding: 8px 15px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .legal-hero h1 {
+    font-size: 32px;
+    letter-spacing: -0.5px;
+  }
+
+  .legal-hero p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .legal-content {
+    padding: 30px 12px 45px;
+  }
+
+  .legal-content .legal-container {
+    padding: 27px 19px;
+    border-radius: 12px;
+  }
+
+  .legal-updated {
+    padding: 10px 12px;
+    margin-bottom: 25px;
+    font-size: 12px;
+  }
+
+  .legal-content h2 {
+    margin-top: 29px;
+    margin-bottom: 13px;
+    padding-bottom: 10px;
+    font-size: 19px;
+  }
+
+  .legal-content p {
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .legal-content ul {
+    padding-left: 20px;
+  }
+
+  .legal-content ul li {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+
+  .legal-contact {
+    padding: 20px 16px;
+  }
+
+  .legal-contact h3 {
+    font-size: 18px;
+  }
+
+  .legal-contact p {
+    font-size: 12px;
+  }
+
+  .legal-content .legal-thankyou {
+    font-size: 15px;
+  }
+
+  .legal-back-btn {
+    width: 100%;
+    text-align: center;
+    padding: 13px 20px;
+  }
+
+}

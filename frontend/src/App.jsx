@@ -60,6 +60,7 @@ import BlogAI from "./pagesAI/BlogAI";
 import BlogDetailAI from "./pagesAI/BlogDetailAI";
 import FAQAI from "./pagesAI/FAQAI";
 import TechnologiesAI from "./pagesAI/TechnologiesAI";
+import PrivacyPolicyAI from "./pagesAI/PrivacyPolicyAI";
 
 
 
@@ -134,6 +135,7 @@ const App=()=>{
                 <Route path="/blogai/:slug" element={<BlogDetailAI/>}/>
                 <Route path="/faqai" element={<FAQAI/>}/>
                 <Route path="/technologiesai" element={<TechnologiesAI/>}/>
+                <Route path="/privacy-policyai" element={<PrivacyPolicyAI/>}/>
 
                 </Route>
 

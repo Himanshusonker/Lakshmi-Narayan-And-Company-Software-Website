@@ -64,6 +64,7 @@ import "./css/BlogAI.css";
 import "./css/BlogDetailAI.css";
 import "./css/FAQAI.css";
 import "./css/TechnologiesAI.css";
+import "./css/PrivacyPolicyAI.css";
 
 
 
